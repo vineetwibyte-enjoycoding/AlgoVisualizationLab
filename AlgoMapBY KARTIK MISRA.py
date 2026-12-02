@@ -1,4 +1,5 @@
 import pygame
+# RENAME TO AlgoMap IMMEDIATELY!!!!!
 font = None
 follower = None
 mousedown = False
