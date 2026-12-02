@@ -35,6 +35,8 @@ Once pushed to the `main` branch, GitHub Pages automatically publishes each fold
 
 ---
 
+**NOTE: IF YOU ARE USING PYGBAG (RECOMMENDED) JUST ADD THE APK, INDEX, AND THE FAVICON**
+
 ## 📄 Standard `index.html` Template
 
 Copy this exact file into every new visualization folder without changing anything:
